@@ -93,7 +93,7 @@ These tools are excellent for identifying usernames, their availability, and ass
 - **WhatsMyName**: [Search Usernames Across Platforms](https://whatsmyname.app/)
 - **NameCheckup**: [Find Social Media & Domain Availability](https://namecheckup.com/)
 - **KnowEm**: [Social Media Username Availability Check](https://knowem.com/)
-- **Usersearch.org**: [OSINT Username Investigations](https://usersearch.org/)
+- **UserSearch.com**: [OSINT Username Investigations](https://usersearch.com/)
 - **PeekYou**: [Discover Social Media Profiles](https://www.peekyou.com/)
 - **Sherlock**: [Find Usernames Across Social Media](https://github.com/sherlock-project/sherlock)
 - **Social Bearing**: [Twitter Analysis & OSINT](https://socialbearing.com/)
